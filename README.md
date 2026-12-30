@@ -15,7 +15,7 @@ Software Engineer at Microsoft, based in New York. I build AI applications and t
 
 ## Currently building
 
-**Twickenham** — a macOS AI music studio adapted from OpenSuno-YuE2, with Modal-hosted GPU inference. I drove implementation with a main coding agent coordinating subagents across the app, deployment and tests. In development; the repository is private for now.
+**Twickenham**: a macOS AI music studio adapted from OpenSuno-YuE2, with Modal-hosted GPU inference. I drove implementation with a main coding agent coordinating subagents across the app, deployment and tests. In development; the repository is private for now.
 
 **Co Steve**: an AI Minecraft sidekick. A macOS app listens and speaks with on-device speech recognition, echo-cancelled text-to-speech and barge-in. A separate brain module turns spoken requests into action plans, looks information up on the web and inspects builds, and a Paper server plugin carries out the actions in game. In development; the repository is private for now.
 
